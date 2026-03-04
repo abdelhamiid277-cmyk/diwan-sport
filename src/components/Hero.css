@@ -1,0 +1,77 @@
+.hero {
+  height: 100vh;
+  background: url("https://cdn.wallpapersafari.com/57/57/PWjaBC.jpg") 
+              no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🔥 Gradient overlay rouge/noir */
+.hero-overlay {
+  background: linear-gradient(
+    rgba(0, 0, 0, 0.85),
+    rgba(120, 0, 0, 0.6)
+  );
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ⭐ Animation apparition */
+.hero-title {
+  font-size: 50px;
+  animation: fadeUp 1s ease forwards;
+}
+
+.hero-subtitle {
+  margin: 20px 0;
+  font-size: 18px;
+  color: #ddd;
+  animation: fadeUp 1.5s ease forwards;
+}
+
+/* 🔥 Button */
+.hero-btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: red;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  animation: fadeUp 2s ease forwards;
+}
+
+.hero-btn:hover {
+  background: white;
+  color: red;
+  transform: scale(1.1);
+}
+
+/* Animation keyframes */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+  }
+}

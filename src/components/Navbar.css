@@ -1,0 +1,78 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  background: #000;
+  border-bottom: 2px solid red;
+}
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.logo-red {
+  color: red;
+}
+
+/* Glow effect logo */
+.logo:hover {
+  text-shadow: 0 0 10px red, 0 0 20px red;
+  transform: scale(1.05);
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+/* LINK STYLE */
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+  padding: 5px 0;
+  transition: 0.3s ease;
+}
+
+/* 🔥 Hover Color + Lift */
+.nav-links li a:hover {
+  color: red;
+  transform: translateY(-3px);
+}
+
+/* ⭐ Underline PRO animation */
+.nav-links li a::before {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(to right, red, darkred);
+  transition: 0.4s ease;
+  transform: translateX(-50%);
+}
+
+/* Animation au hover */
+.nav-links li a:hover::before {
+  width: 100%;
+}
+
+/* 🔴 Effet glow sur hover */
+.nav-links li a:hover {
+  text-shadow: 0 0 5px red;
+}
